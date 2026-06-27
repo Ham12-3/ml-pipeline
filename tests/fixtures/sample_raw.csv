@@ -1,0 +1,5 @@
+Species,Island,Bill Length (mm),Bill Depth (mm),Flipper Length (mm),Body Mass (g),Sex,Year,source_url,scrape_time_utc
+Adelie,Torgersen,39.1,18.7,181,3750,male,2007,https://example.com/data.csv,2026-06-27T21:00:00+00:00
+Adelie,Torgersen,39.1,18.7,181,3750,male,2007,https://example.com/data.csv,2026-06-27T21:01:00+00:00
+Gentoo,Biscoe,46.5,14.4,217,4900,female,2008,https://example.com/data.csv,2026-06-27T21:02:00+00:00
+Chinstrap,Dream,50.0,19.5,,3900,,2009,https://example.com/data.csv,2026-06-27T21:03:00+00:00

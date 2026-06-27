@@ -1,0 +1,23 @@
+source:
+  url: "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/penguins.csv"
+  format: "csv"
+  html_table_selector:
+  user_agent: "ml-pipeline-example/1.0 (+https://example.com/contact)"
+  request_delay_seconds: 1.0
+  timeout_seconds: 20
+  respect_robots_txt: true
+
+data:
+  target_column: "species"
+  test_size: 0.2
+  random_state: 42
+
+paths:
+  raw_dir: "data/raw"
+  raw_filename: "raw.csv"
+  processed_dir: "data/processed"
+  cleaned_filename: "cleaned.csv"
+  models_dir: "models"
+  model_filename: "model.joblib"
+  reports_dir: "reports"
+  metrics_filename: "metrics.json"
